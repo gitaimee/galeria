@@ -32,7 +32,7 @@ html {
   color: var(--ink);
   font-family: var(--font-main, "Geist Pixel", monospace);
   padding-bottom: 0;
-  overflow-x: clip;
+  overflow-x: hidden;
 }
 
 .exhibit-page img {
@@ -1096,7 +1096,7 @@ html {
   align-items: flex-end;
   justify-content: center;
   padding-bottom: 220px;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .footer-eye {
