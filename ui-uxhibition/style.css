@@ -1509,6 +1509,24 @@ html {
     font-size: 15px;
   }
 
+  .landing-column {
+    order: -1;
+  }
+
+  .mockup-frame--cp-result {
+    order: -1;
+  }
+
+  .careerpath-palette-col {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .careerpath-palette-col .palette-row {
+    order: -1;
+    margin-bottom: 16px;
+  }
+  
   .carrie-visual {
     max-width: 240px;
   }
