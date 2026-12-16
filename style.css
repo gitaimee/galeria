@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Geist+Pixel&display=swap');
+
+:root {
+  --font-main: "Geist Pixel", sans-serif;
+  --bg: #ffffff;
+  --surface: #f7f7f8;
+  --text: #111111;
+  --muted: #565660;
+  --border: #eaeaea;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  overscroll-behavior: none;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-main);
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+.lost-wrapper {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 24px;
+  gap: 24px;
+}
+
+@keyframes spookyFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.lost-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  animation: spookyFloat 3.5s ease-in-out infinite;
+}
+
+.lost-message {
+  color: var(--muted);
+  font-size: 23px;
+  line-height: 1.6;
+  margin-bottom: 100px;
+}
+
+.btn-pill {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 8px 20px;
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--text);
+  border-radius: 999px;
+  font-size: 18px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-pill:hover {
+  background: var(--text);
+  color: var(--bg);
+}
+
+.exhibit-page {
+  padding-bottom: 192px;
+}
+
+.exhibit-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 56px;
+}
+
+.exhibit-hero {
+  min-height: 735px;
+  padding: 96px 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-title {
+  font-size: clamp(3.25rem, 9vw, 128px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 80px;
+}
+
+.hero-statement {
+  max-width: 548px;
+  text-align: right;
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.explore-section {
+  padding: 40px 0 120px;
+  text-align: center;
+}
+
+.explore-heading {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 64px;
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding: 24px 48px;
+}
+
+.explore-item {
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform 0.2s ease-in-out;
+}
+
+.explore-item:hover {
+  transform: translateY(-4px);
+}
+
+.explore-item h3 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.explore-item p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.project-exhibit {
+  padding-top: 96px;
+  margin-bottom: 160px;
+}
+
+.project-header {
+  margin-bottom: 64px;
+}
+
+.project-name {
+  font-size: clamp(2.75rem, 6.5vw, 96px);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+
+.project-meta {
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.project-showcase {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.project-desc p {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--text);
+}
+
+.project-media img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  display: block;
+}
+
+.exhibit-footer {
+  margin-top: 120px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 960px) {
+  .exhibit-container {
+    padding: 0 24px;
+  }
+  .explore-grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+  .project-showcase {
+    grid-template-columns: 1fr;
+  }
+  .hero-statement {
+    text-align: left;
+  }
+}
