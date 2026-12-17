@@ -1096,7 +1096,7 @@ html {
   align-items: flex-end;
   justify-content: center;
   padding-bottom: 220px;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .footer-eye {
