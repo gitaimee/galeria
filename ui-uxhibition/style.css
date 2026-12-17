@@ -32,7 +32,7 @@ html {
   color: var(--ink);
   font-family: var(--font-main, "Geist Pixel", monospace);
   padding-bottom: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .exhibit-page img {
@@ -144,7 +144,6 @@ html {
 }
 
 .footer-gradient {
-  inset: -180px 0 0 0;
   transform: scaleY(-1);
   z-index: 2;
 }
